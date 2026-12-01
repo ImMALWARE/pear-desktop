@@ -2,7 +2,15 @@
 
 All notable changes to this project will be documented in this file. Dates are displayed in UTC.
 
-#### 3.12.0
+#### [v3.12.1](https://github.com/ImMALWARE/pear-desktop/compare/v3.12.0...v3.12.1)
+
+- Update changelog for v3.12.0 [`1739ce3`](https://github.com/ImMALWARE/pear-desktop/commit/1739ce3b041600b26c7887492d4d64286edb5ba8)
+- fix: bump deps [`21a5303`](https://github.com/ImMALWARE/pear-desktop/commit/21a5303041706d3b9709e31b04c65055f2614258)
+- Old stuff & ability to build [`1ec40b9`](https://github.com/ImMALWARE/pear-desktop/commit/1ec40b99d0a702aa0db35d080c2ec169acb0cbf7)
+
+#### v3.12.0
+
+> 25 August 2026
 
 - fix(deps): update dependency pinyin-pro to v3.28.1 [`#4504`](https://github.com/ImMALWARE/pear-desktop/pull/4504)
 - Remove compact sidebar plugin [`#4123`](https://github.com/ImMALWARE/pear-desktop/pull/4123)
@@ -1680,6 +1688,6 @@ All notable changes to this project will be documented in this file. Dates are d
 - Fix https://github.com/th-ch/youtube-music/pull/578#issuecomment-1035517531 [`#578`](https://github.com/th-ch/youtube-music/pull/578)
 - fix #490 [`#490`](https://github.com/ImMALWARE/pear-desktop/issues/490)
 - fix #472 [`#472`](https://github.com/ImMALWARE/pear-desktop/issues/472)
-- fix: kuromoji zlib and apply rolldown-vite [`f047dd2`](https://github.com/ImMALWARE/pear-desktop/commit/f047dd2d2df189b55b60188392c451aad65b7a1b)
-- feat: migrate from eslint to oxlint [`de90bbc`](https://github.com/ImMALWARE/pear-desktop/commit/de90bbc79211ee6de8278e28830976c4884480bb)
-- chore: update dependencies and remove unused code [`220b105`](https://github.com/ImMALWARE/pear-desktop/commit/220b10520ed4c094db62242aa7136fb2ff804558)
+- fix: remove `xo`, migration to `eslint` [`c722896`](https://github.com/ImMALWARE/pear-desktop/commit/c722896a73cfbca3bbbab67bfcdfa639474e9030)
+- bump deps version, remove yarn [`c837f10`](https://github.com/ImMALWARE/pear-desktop/commit/c837f104f75270ef29e01c68bed3f6ca8962f866)
+- Migrate to yarn to install packages without package.json (but keep npm rebuild) [`9371a48`](https://github.com/ImMALWARE/pear-desktop/commit/9371a4827e2312258a4f692c18f964155d57ceb8)
